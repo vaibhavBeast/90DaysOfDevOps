@@ -13,16 +13,31 @@ This is the command toolkit you will reuse for years.
 ---
 
 ## Expected Output
-By the end of today, you should have:
+- Process management
+1. ps - Displays all currently running process.
+<img width="362" height="112" alt="image" src="https://github.com/user-attachments/assets/0bfaffd1-c432-4d62-ac9a-383e6c2a7fda" />
 
-- A markdown file named:  
-  `linux-commands-cheatsheet.md`
+2. ps -ef - Displays all processes with detailed full format
+<img width="1592" height="227" alt="image" src="https://github.com/user-attachments/assets/2ca4173d-c3c4-479f-a1cf-9e3225bef6da" />
 
-or
+3. ps aux - Display processes with cpu and memory usage.
+<img width="1377" height="205" alt="image" src="https://github.com/user-attachments/assets/8bea7cb8-ed0e-469b-9332-da085e6c9ef5" />
 
-- A hand written cheat sheet (Recommended)
+4. top - shows continuously updated memory,cpu and process information
+<img width="1372" height="401" alt="image" src="https://github.com/user-attachments/assets/405475c8-5551-4e3d-8868-92ebbf275254" />
+q	Quit
+k	Kill a process
+P	Sort by CPU
+M	Sort by memory
+1	Show individual CPU cores
 
-Your cheat sheet should be easy to scan during real troubleshooting.
+6. htop - interactive process monitoring,provies better UI than top.
+<img width="1452" height="507" alt="image" src="https://github.com/user-attachments/assets/5e90816f-48c5-48d5-8087-f6d90c8e40cd" />
+
+7. pgrep - find process by name
+<img width="460" height="90" alt="image" src="https://github.com/user-attachments/assets/4d6a9f94-cb6d-4ff5-bc13-65da3d6bfeda" />
+
+8. 
 
 ---
 
@@ -65,18 +80,4 @@ The faster you can inspect logs and network issues, the faster you can:
 
 ---
 
-## Learn in Public
-Share your Day 03 progress on LinkedIn:
 
-- Post 2–3 lines on your favorite Linux commands
-- Share one log command and one networking command
-- Optional: screenshot of your cheat sheet
-
-Use hashtags:
-#90DaysOfDevOps
-#DevOpsKaJosh
-#TrainWithShubham
-
-
-Happy Learning  
-**TrainWithShubham**
