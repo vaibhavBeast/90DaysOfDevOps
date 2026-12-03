@@ -36,8 +36,48 @@ M	Sort by memory
 
 7. pgrep - find process by name
 <img width="460" height="90" alt="image" src="https://github.com/user-attachments/assets/4d6a9f94-cb6d-4ff5-bc13-65da3d6bfeda" />
+ 
+8. pstree -p - Displays processes with id in a hierarchical tree like structure.
+<img width="901" height="467" alt="image" src="https://github.com/user-attachments/assets/f9d04936-d409-459c-829e-5de2135efd14" />
 
-8. 
+9. kill -9 pid - forcefull termination of a process.
+10. killall firefox - kill all processes related to firefox
+
+11. sleep 300 & - Run process in the background 
+<img width="482" height="56" alt="image" src="https://github.com/user-attachments/assets/b447ff8b-2ebb-4834-bf42-ed034cf9355d" />
+
+12. jobs - display background jobs associated with current shell
+<img width="571" height="71" alt="image" src="https://github.com/user-attachments/assets/9f57a0dd-3b6a-460b-80e7-17a68cda071f" />
+
+13. fg - Bring process to foreground
+14. bg - Resume process in background ( ctrl + z - suspend forground process first)
+15. nohup - Run process even if terminal closes. this ignores terminal hangup calls.
+    nohup python vaibhav.py &
+
+16. nice - start process with priority.
+nice -n 10 python vaibhav.py  
+Nice value range:
+- -20 Highest priority to 19 Lowest priority
+
+17. renice - change existing process priority.
+renice 10 -p 1234
+
+18. free -h - displays memory usage
+<img width="967" height="102" alt="image" src="https://github.com/user-attachments/assets/939fe3be-a951-4e1f-9ad2-c28494a66b4d" />
+
+19. vmstat - display system performance statistics.
+20. uptime - shows system uptime and load average
+21. lsof -p 1234 - shows files opened by process 1234
+22. lsof -i :8080 - find process using port no. 8080
+
+
+
+
+
+
+
+
+
 
 ---
 
