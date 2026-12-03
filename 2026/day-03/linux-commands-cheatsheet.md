@@ -77,13 +77,14 @@ renice 10 -p 1234
 2. cat >> file1.txt - Append content
    
 3. ls - list files and directories.
-''Command	Purpose
+``` Command	Purpose
 ls	List files
 ls -l	Detailed listing
 ls -a	Show hidden files
 ls -lh	Human-readable file sizes
 ls -lt	Sort by modification time
-ls -R	List recursively ''
+ls -R	List recursively
+```
 
 4. mkdir -p devops/vaibhav/notes - creates nested directories, create parent if not exists
 5. echo "Learning devops" > file1.txt - add content into file. (>> append)
@@ -97,13 +98,14 @@ ls -R	List recursively ''
 12. find /home -type d (directory) -type -f(files)
     
 13. grep "vaibhav" file1.txt - search text inside file 
-''Command	Purpose
+```
+Command	Purpose
 grep "error" file.txt	Search text
 grep -i "error" file.txt	Ignore case
 grep -n "error" file.txt	Show line numbers
 grep -r "error" /var/log	Recursive search
 grep -v "error" file.txt	Show non-matching lines
-''
+```
 14. df -h - disk free space
 <img width="902" height="287" alt="image" src="https://github.com/user-attachments/assets/08535374-f731-4c3a-8ce3-56c79c0efa8d" />
 
@@ -112,7 +114,8 @@ grep -v "error" file.txt	Show non-matching lines
 
 16. file script.sh - identifies the file type
 17. stat script.sh - file information
-''8. Additional Important Commands
+```
+8. Additional Important Commands
 Command	Purpose	Example
 ln    	Create links	ln -s file.txt link.txt
 which	   Find executable path	which python3
@@ -126,9 +129,9 @@ cut	   Extract columns or fields	cut -d: -f1 /etc/passwd
 tar	   Archive files	tar -cvf backup.tar devops/
 gzip	   Compress files	gzip file.txt
 gunzip	   Decompress gzip files	gunzip file.txt.gz
-''
+```
 
-''
+```
 Directory	Purpose
 /	Root directory
 /home	User home directories
@@ -145,7 +148,7 @@ Directory	Purpose
 /proc	Process and kernel information
 /boot	Boot-related files
 /mnt	Temporary mount points
-''
+```
 
 ---
 
