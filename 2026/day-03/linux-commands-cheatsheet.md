@@ -71,13 +71,81 @@ renice 10 -p 1234
 22. lsof -i :8080 - find process using port no. 8080
 
 
+- File System
 
+1. cat > file1.txt - Enter file contenct, ctrl + D and save
+2. cat >> file1.txt - Append content
+   
+3. ls - list files and directories.
+''Command	Purpose
+ls	List files
+ls -l	Detailed listing
+ls -a	Show hidden files
+ls -lh	Human-readable file sizes
+ls -lt	Sort by modification time
+ls -R	List recursively ''
 
+4. mkdir -p devops/vaibhav/notes - creates nested directories, create parent if not exists
+5. echo "Learning devops" > file1.txt - add content into file. (>> append)
 
+6. rm -r devops - removes directory and its contenct ( -rf forcefully delete,remvoes without confirmation)
+7. head -n 5 file1.txt - displays first lines
+8. tail -n 5 file1.txt - displays last lines
+9. less application.log - view large files
+10. more application.log - view long files page by page
+11. find /home -name "*.log" - find files by name
+12. find /home -type d (directory) -type -f(files)
+    
+13. grep "vaibhav" file1.txt - search text inside file 
+''Command	Purpose
+grep "error" file.txt	Search text
+grep -i "error" file.txt	Ignore case
+grep -n "error" file.txt	Show line numbers
+grep -r "error" /var/log	Recursive search
+grep -v "error" file.txt	Show non-matching lines
+''
+14. df -h - disk free space
+<img width="902" height="287" alt="image" src="https://github.com/user-attachments/assets/08535374-f731-4c3a-8ce3-56c79c0efa8d" />
 
+15. du -h - directory usage
+<img width="382" height="122" alt="image" src="https://github.com/user-attachments/assets/c50cb2fc-76a3-4411-9d26-742b41e34a84" />
 
+16. file script.sh - identifies the file type
+17. stat script.sh - file information
+''8. Additional Important Commands
+Command	Purpose	Example
+ln    	Create links	ln -s file.txt link.txt
+which	   Find executable path	which python3
+whereis	   Locate binary and related files	whereis nginx
+basename	   Extract filename	basename /home/file.txt
+dirname   	Extract directory path	dirname /home/file.txt
+wc	    Count lines, words, characters	wc -l file.txt
+sort	    Sort file contents	sort file.txt
+uniq	   Remove adjacent duplicate lines	sort file.txt \| uniq
+cut	   Extract columns or fields	cut -d: -f1 /etc/passwd
+tar	   Archive files	tar -cvf backup.tar devops/
+gzip	   Compress files	gzip file.txt
+gunzip	   Decompress gzip files	gunzip file.txt.gz
+''
 
-
+''
+Directory	Purpose
+/	Root directory
+/home	User home directories
+/root	Root user's home
+/etc	Configuration files
+/var	Variable data and logs
+/var/log	System and application logs
+/tmp	Temporary files
+/bin	Essential user commands
+/sbin	System administration commands
+/usr	User applications and utilities
+/opt	Optional third-party software
+/dev	Device files
+/proc	Process and kernel information
+/boot	Boot-related files
+/mnt	Temporary mount points
+''
 
 ---
 
