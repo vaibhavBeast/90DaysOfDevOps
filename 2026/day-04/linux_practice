@@ -30,6 +30,15 @@ Your note should show what you actually ran on your system.
 Follow these rules while creating your practice note:
 
 - Run and record output for **at least 6 commands**
+
+1. ps aux - Display all running processes with their memory and cpu usage.
+
+
+
+
+
+
+
 - Include **2 process commands** (`ps`, `top`, `pgrep`, etc.)
 - Include **2 service commands** (`systemctl status`, `systemctl list-units`, etc.)
 - Include **2 log commands** (`journalctl -u <service>`, `tail -n 50`, etc.)
